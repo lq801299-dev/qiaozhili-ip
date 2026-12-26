@@ -1,0 +1,10 @@
+*
+!Dockerfile
+!public/
+!public/**
+!server.mjs
+!setup.mjs
+!orders.mjs
+!security.mjs
+!catalog.json
+!otp.mjs

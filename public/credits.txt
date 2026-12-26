@@ -1,0 +1,17 @@
+巧智利 IP  ·  图像来源
+
+地表  NASA Earth Observatory, Blue Marble: Next Generation, August 2004. Reto Stöckli and NASA Earth Observatory.
+https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography-bathymetry/
+
+夜间灯光  NASA Earth Observatory, Black Marble 2016. NASA Earth Observatory images by Joshua Stevens, using Suomi NPP VIIRS data from Miguel Román, NASA GSFC.
+https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/
+
+云层  Matt Eason, Live Cloud Maps (CC0). A single snapshot of the cloud map is used for illustration.
+https://github.com/matteason/live-cloud-maps
+
+网站采用独立渲染与示意轨迹，画面不表示实时天气或实际网络线路，素材提供方与本服务无关。
+
+地区图标  flag-icons, MIT License, Panayiotis Lipiridis
+https://github.com/lipis/flag-icons
+
+城市夜景由 AI 生成，仅供场景展示。

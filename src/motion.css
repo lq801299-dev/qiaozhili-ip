@@ -1,0 +1,72 @@
+header{background:#ffffffed;backdrop-filter:blur(20px);transition:box-shadow .32s}
+header.lift{box-shadow:0 8px 32px #2147740d}
+.bar{transition:height .32s}
+@media(min-width:961px){header.lift .bar{height:66px}}
+.hero{background:radial-gradient(ellipse 51% 93% at 79% 49%,#bfe1ff 5%,transparent 93%),linear-gradient(112deg,#fbfdff 7%,#e8f4ff 65%,#ecfaff);--shift:0}
+.mesh{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(90deg,#5191d516 1px,transparent 1px),linear-gradient(#5191d516 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(80deg,transparent 20%,#000 78%,transparent);transform:translateY(calc(90px * var(--shift)))}
+.hero:after{content:'';position:absolute;inset:78% 0 0;background:linear-gradient(transparent,white);z-index:-1}
+.model{position:absolute;left:calc(50% + min(21.25vw,312px));width:min(59vw,920px);top:0;height:100%;transform:translate(-50%,calc(var(--shift) * 21%)) scale(calc(1 + var(--shift) * .16));opacity:calc(1 - var(--shift) * 1.1)}
+.model canvas{width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y;animation:arrive 1.3s cubic-bezier(.14,.72,.15,1) both}
+.model canvas:active{cursor:grabbing}
+.halt{position:absolute;bottom:7%;right:15%;height:34px;width:34px;border-radius:50%;background:#ffffff85;color:#426493;border:1px solid #b7d6f6}
+.halt svg{width:15px}
+.halt:hover{background:white}
+.intro{height:clamp(535px,72svh,720px);position:relative;pointer-events:none;opacity:calc(1 - var(--shift) * 1.45);transform:translateY(calc(var(--shift) * 11%))}
+.intro a,.intro button{pointer-events:auto}
+.intro>*{animation:enter .84s cubic-bezier(.18,.75,.18,1) both}
+.intro .tag{color:#1663ee;border:0;background:none;padding:0;gap:10px;letter-spacing:2px}
+.intro .tag:after{content:'';display:block;width:60px;height:1px;background:linear-gradient(90deg,#3e82fa,transparent)}
+.intro h1{font-size:clamp(4.25rem,6.35vw,6.25rem);letter-spacing:-.045em;animation-delay:70ms;margin:22px 0 16px}
+.intro h1 span{color:transparent;background:linear-gradient(110deg,#1154f3,#159cff 46%,#1b5eff 67%);background-size:200% 100%;background-clip:text;-webkit-background-clip:text;animation:luster 6s ease-in-out infinite alternate}
+.intro p{animation-delay:145ms}
+.features{margin:26px 0 31px;animation-delay:220ms}
+.heroPrice{display:flex;align-items:baseline;gap:7px;color:#425678;font-size:1rem;animation-delay:280ms}
+.heroPrice b{font-size:1.6rem;font-weight:650;letter-spacing:-1px;color:var(--blue)}
+.heroPrice strong{font-size:3rem;letter-spacing:-2px;margin-left:2px;line-height:1.1}
+.heroPrice small{margin-left:9px;color:#627893;font-size:.89rem}
+.actions{margin-top:25px;animation-delay:340ms}
+.actions a,.actions button{border-radius:15px;min-height:54px}
+.actions a{position:relative;overflow:hidden;box-shadow:0 10px 24px #0955f835}
+.actions a:after{content:'';position:absolute;inset:0;transform:translateX(-120%);background:linear-gradient(105deg,transparent 28%,#ffffff50,transparent 72%);animation:sweep 5.3s ease infinite}
+.slideCue{position:absolute;bottom:28px;left:50%;height:38px;width:23px;border-radius:25px;border:1px solid #8bb5e5;opacity:calc(1 - var(--shift) * 6)}
+.slideCue span{background:#2478ef;width:4px;height:8px;border-radius:4px;animation:scroll 2.2s ease-in-out infinite}
+.rail{position:fixed;right:1.8%;top:45%;z-index:4;display:grid}
+.rail a{display:grid;place-items:center;width:24px;height:26px;position:relative}
+.rail a:after{content:'';border-radius:10px;background:#8aaad585;width:6px;height:6px;transition:height .35s,background .3s}
+.rail a[aria-current]:after,.rail a:hover:after{background:var(--blue);height:18px}
+.rail span{pointer-events:none;position:absolute;right:26px;white-space:nowrap;background:white;border-radius:7px;padding:4px 9px;box-shadow:0 4px 18px #0758ae12;font-size:.88rem;opacity:0;transition:opacity .3s}
+.rail a:hover span{opacity:1}
+.tile:before{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(165px circle at var(--x) var(--y),#0f87ff1c,transparent);opacity:0;transition:opacity .38s;z-index:-1}
+.tile:hover:before{opacity:1}
+.tile{transition:box-shadow .35s,transform .4s,border-color .3s}
+.tile:hover{transform:translateY(-6px)}
+.animate:not(.in) :is(.titlebar,.tile,.steps>div,.note,details){opacity:0}
+.animate.in :is(.titlebar,.tile,.steps>div,.note,details){animation:unfold .72s cubic-bezier(.16,.75,.21,1) backwards}
+.animate.in :is(.tile,.steps>div,details):nth-child(2){animation-delay:.09s}
+.animate.in :is(.tile,.steps>div,details):nth-child(3){animation-delay:.16s}
+.animate.in :is(.tile,details):nth-child(4){animation-delay:.23s}
+.animate.in :is(.tile,details):nth-child(n+5){animation-delay:.3s}
+.animate.in .tile:nth-child(n+7){animation-delay:.4s}
+dialog[open]{animation:unfold .32s cubic-bezier(.18,.81,.22,1) both}
+@keyframes enter{from{opacity:0;transform:translateY(27px);filter:blur(7px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
+@keyframes arrive{from{opacity:0;transform:translateX(9%) scale(.78) rotate(-13deg)}to{opacity:1;transform:none}}
+@keyframes unfold{from{opacity:0;translate:0 22px;scale:.982}to{opacity:1;translate:0;scale:1}}
+@keyframes scroll{0%,100%{transform:translateY(-7px);opacity:0}30%{opacity:1}80%{transform:translateY(7px);opacity:.15}}
+@keyframes sweep{0%,71%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+@keyframes luster{to{background-position:100% center}}
+@media(max-width:1100px){.model{left:74%;width:55vw}.rail{display:none}.intro{height:546px}}
+@media(max-width:900px){.model{left:76%;width:54vw}.intro h1{font-size:3.7rem}.intro{height:510px}.intro p{font-size:1.03rem}.features{font-size:.86rem}.features span+span{padding-left:8px;margin-left:8px}.actions a,.actions button{min-height:46px}.heroPrice strong{font-size:2.6rem}}
+@media(max-width:740px){
+.hero{background:radial-gradient(ellipse 75% 45% at 50% 72%,#b9deff,transparent),linear-gradient(#f9fcff,#e3f3ff)}
+.intro{height:auto;padding:40px 0 min(88vw,435px);transform:none;opacity:1}
+.intro .tag{letter-spacing:1px}.intro .tag:after{display:none}
+.intro h1{margin:14px 0 10px;font-size:clamp(2.65rem,11.7vw,3.8rem)}
+.features{margin:18px 0 20px}
+.heroPrice{font-size:.92rem}.heroPrice strong{font-size:2.24rem}.heroPrice small{font-size:.84rem}
+.actions{margin-top:18px;gap:12px}.actions a,.actions button{min-height:44px;border-radius:12px}
+.model{width:min(116vw,605px);top:auto;left:50%;height:min(91vw,460px);bottom:-10px;transform:translateX(-50%);opacity:1}
+.halt{bottom:11%;right:14%;height:31px;width:31px}
+.slideCue{display:none}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.intro,.model,.animate:not(.in) :is(.titlebar,.tile,.steps>div,.note,details){opacity:1}.model{transform:translateX(-50%)}.intro,.mesh{transform:none}}
+

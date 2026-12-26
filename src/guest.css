@@ -1,0 +1,11 @@
+.retrieve{background:#0f233e;border:1px solid #284269;border-radius:12px;padding:15px;margin:12px 0 18px}
+.retrieve summary{cursor:pointer;color:#a0e3ff;font-size:15px}
+.retrieve summary:after{content:'＋';float:right}
+.retrieve[open] summary:after{content:'−'}
+.retrieve p{color:#cad8eb;font-size:14px}
+.retrieve code{display:block;overflow-wrap:anywhere;user-select:all;letter-spacing:.5px;color:#98f1db;font-size:16px;padding:10px 0;white-space:normal}
+.retrieve .link{padding:6px 0}
+.modal .retrieve input{width:100%;font-size:15px}
+.footlegal{padding:0 18px 26px;text-align:center;font-size:13px;color:#97abc7}
+.unlock label+label{margin-top:12px}
+

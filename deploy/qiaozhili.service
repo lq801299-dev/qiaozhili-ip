@@ -1,0 +1,23 @@
+[Unit]
+Description=Qiaozhili independent store
+After=network.target
+
+[Service]
+Type=simple
+User=qiaozhili
+Group=qiaozhili
+WorkingDirectory=/opt/qiaozhili
+EnvironmentFile=/etc/qiaozhili.conf
+Environment=STORE_DATA=/var/lib/qiaozhili
+ExecStart=/usr/bin/node /opt/qiaozhili/server.mjs
+Restart=on-failure
+RestartSec=5
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/qiaozhili
+
+[Install]
+WantedBy=multi-user.target

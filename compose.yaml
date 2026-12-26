@@ -1,0 +1,18 @@
+services:
+  shop:
+    build: .
+    restart: unless-stopped
+    environment:
+      PUBLIC_ORIGIN: ${PUBLIC_ORIGIN:?set PUBLIC_ORIGIN}
+      ICP_NUMBER: ${ICP_NUMBER:-}
+    ports:
+      - "127.0.0.1:8787:8787"
+    volumes:
+      - shop_data:/srv/data
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+volumes:
+  shop_data:
+    name: qiaozhili_store_data
+
